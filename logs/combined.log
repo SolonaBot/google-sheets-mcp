@@ -1,0 +1,4 @@
+{"level":"info","message":"Attempting token refresh for sheets","timestamp":"2025-04-22T18:28:08.379Z"}
+{"level":"info","message":"Successfully refreshed token for sheets","timestamp":"2025-04-22T18:28:08.386Z"}
+{"level":"info","message":"Attempting token refresh for sheets","timestamp":"2025-04-22T18:28:08.393Z"}
+{"error":{},"level":"error","message":"Token refresh failed for sheets","timestamp":"2025-04-22T18:28:08.394Z"}

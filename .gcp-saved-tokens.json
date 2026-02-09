@@ -1,8 +1,0 @@
-{
-  "access_token": "ya29.a0AZYkNZhILCRFhFeg47jcBYILEYCq7-BKJ9WFMNy41D5juf8kL0IrfeS5hYEdRshCi_I3LI9v1xcYR2SkgUY7o99c-Zk4SsfOYVuaCVQfvp9YgkDQ3VOYbLpQjk6oj5JB2VSMDouzQqONG2hIpUPGue4tH5egAoiW4aVlkyu6MwaCgYKAcUSARYSFQHGX2MiEUSeYSJ6ilrZW3dMpnaT5Q0177",
-  "scope": "https://www.googleapis.com/auth/drive.file https://www.googleapis.com/auth/spreadsheets",
-  "token_type": "Bearer",
-  "refresh_token_expires_in": 12829,
-  "expiry_date": 1745697190005,
-  "refresh_token": "1//01O8eQ_UUW8LQCgYIARAAGAESNwF-L9Ir6uCAgJvObYvaAaxUexxGv1tUoG7ANmzfWV0OSeQYRS7HoGJelpQ3GHw_GtwOwamzwIg"
-}
